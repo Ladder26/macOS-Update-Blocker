@@ -1,0 +1,46 @@
+# macOS / macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS specific files / macOS 特定文件
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Backup files / 备份文件
+*.backup
+*.bak
+*.swp
+*.tmp
+
+# IDE and editor files / IDE 和编辑器文件
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs / 日志文件
+*.log
+logs/
+
+# User data (if any) / 用户数据（如有）
+user-data/
+config.local
+
+# Test files / 测试文件
+test/
+tests/
+*.test
+
+# Temporary files / 临时文件
+temp/
+tmp/
+
+# Scripts output (if any scripts generate output) / 脚本输出（如有）
+output/
+
+# Screenshots that may contain sensitive info / 可能包含敏感信息的截图
+# Uncomment if needed / 如需使用请取消注释
+# assets/screenshots/

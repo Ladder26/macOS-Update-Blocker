@@ -1,4 +1,4 @@
-# macOS Update Blocker
+# MacOS Update Blocker
 
 <p align="center">
   <strong>彻底禁止 macOS 系统自动更新 | Completely Disable macOS Automatic Updates</strong>
